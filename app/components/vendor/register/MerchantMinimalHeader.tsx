@@ -9,7 +9,7 @@ export function MerchantMinimalHeader({ stepLabel }: MerchantMinimalHeaderProps)
   return (
     <header className="sticky top-0 z-50 w-full bg-surface shadow-[0px_12px_32px_rgba(0,0,0,0.12)]">
       <div className="mx-auto flex h-20 w-full max-w-7xl items-center justify-between px-4 sm:px-6">
-        <span className="text-2xl font-bold text-primary">EcoMarket</span>
+        <span className="text-2xl font-bold text-primary">EcoMart</span>
 
         <span className="hidden text-sm font-medium text-on-surface-variant md:block">{stepLabel}</span>
 

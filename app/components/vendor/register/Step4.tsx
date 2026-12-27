@@ -244,7 +244,7 @@ export function Step4({ registrationData, initialData, onSubmit }: Step4Props) {
                 <span className="font-semibold text-primary">Your data is encrypted and kept strictly confidential.</span>
                 <br />
                 <span className="text-on-surface-variant">
-                  EcoMarket uses industry-standard 256-bit AES encryption to protect your banking details. This
+                  EcoMart uses industry-standard 256-bit AES encryption to protect your banking details. This
                   information is only used for automated settlement processing.
                 </span>
               </p>

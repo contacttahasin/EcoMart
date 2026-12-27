@@ -41,7 +41,7 @@ export function Step2({ initialData, onNext, onBack }: Step2Props) {
             </div>
             <div className="absolute inset-0 flex flex-col justify-end bg-gradient-to-t from-black/60 to-transparent p-6">
               <p className="text-sm italic text-white">
-                &ldquo;EcoMarket helped us scale our organic boutique to over 500 orders a month.&rdquo;
+                &ldquo;EcoMart helped us scale our organic boutique to over 500 orders a month.&rdquo;
               </p>
               <p className="mt-1 text-xs text-white/80">— Green Leaf Co.</p>
             </div>
@@ -184,7 +184,7 @@ export function Step2({ initialData, onNext, onBack }: Step2Props) {
         <div className="mt-6 flex items-start gap-2 px-4">
           <ShieldCheck aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 text-secondary" />
           <p className="text-sm text-on-surface-variant">
-            EcoMarket uses industry-standard encryption to protect your business data. Your sensitive documents will
+            EcoMart uses industry-standard encryption to protect your business data. Your sensitive documents will
             only be used for identity and business verification purposes.
           </p>
         </div>

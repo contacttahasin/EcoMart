@@ -9,7 +9,7 @@ export function MerchantPortalHeader() {
       <div className="mx-auto flex h-20 w-full max-w-7xl items-center justify-between px-4 sm:px-6">
         <div className="flex items-center gap-2">
           <Link href="/" className="text-2xl font-bold text-primary">
-            EcoMarket
+            EcoMart
           </Link>
           <span className="rounded-full bg-secondary-container px-2 py-0.5 text-xs font-semibold text-on-secondary-container">
             Merchant Portal

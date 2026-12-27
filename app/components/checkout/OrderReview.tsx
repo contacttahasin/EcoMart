@@ -146,7 +146,7 @@ export function OrderReview({ items, shippingCost, customerId, shipping, deliver
       </button>
 
       <p className="mt-4 text-center text-sm text-on-surface-variant">
-        By placing your order, you agree to EcoMarket&apos;s{" "}
+        By placing your order, you agree to EcoMart&apos;s{" "}
         <a href="#" className="underline">
           Terms of Service
         </a>

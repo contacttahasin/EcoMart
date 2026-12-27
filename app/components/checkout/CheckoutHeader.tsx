@@ -7,7 +7,7 @@ export function CheckoutHeader() {
       <div className="mx-auto flex w-full max-w-7xl items-center justify-between px-4 py-3 sm:px-6">
         <Link href="/" className="flex items-center gap-2">
           <Leaf aria-hidden="true" className="h-6 w-6 text-primary" />
-          <span className="text-xl font-bold text-primary sm:text-2xl">EcoMarket</span>
+          <span className="text-xl font-bold text-primary sm:text-2xl">EcoMart</span>
         </Link>
 
         <div className="flex items-center gap-6">

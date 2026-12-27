@@ -62,7 +62,7 @@ export default function Footer() {
         <div className="flex flex-col gap-10 md:flex-row md:justify-between md:gap-12">
           <div className="max-w-xs">
             <Link href="/" className="text-xl font-bold text-foreground">
-              EcoMarket
+              EcoMart
             </Link>
             <p className="mt-3 text-sm text-on-surface-variant">
               Our mission is to build a sustainable global marketplace by
@@ -124,7 +124,7 @@ export default function Footer() {
 
         <div className="mt-10 flex flex-col gap-4 border-t border-outline-variant pt-6 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-xs text-on-surface-variant">
-            © {year} EcoMarket Marketplace. All Rights Reserved. Created by Tahasin Islam and Masfi.
+            © {year} EcoMart Marketplace. All Rights Reserved. Created by Tahasin Islam and Masfi.
           </p>
           <div className="flex items-center gap-4 text-xs text-on-surface-variant">
             <span>English (US)</span>

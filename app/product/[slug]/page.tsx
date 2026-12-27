@@ -17,11 +17,11 @@ export async function generateMetadata({
   const product = await getProductBySlug(slug);
 
   if (!product) {
-    return { title: "Product Not Found — EcoMarket" };
+    return { title: "Product Not Found — EcoMart" };
   }
 
   return {
-    title: `${product.title} — EcoMarket`,
+    title: `${product.title} — EcoMart`,
     description: product.shortDescription ?? product.description,
   };
 }

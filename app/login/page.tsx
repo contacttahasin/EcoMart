@@ -63,7 +63,7 @@ export default function LoginPage() {
       </main>
 
       <footer className="flex w-full flex-col items-center gap-4 border-t border-outline-variant/30 bg-surface px-4 py-6 sm:flex-row sm:justify-between sm:px-6">
-        <p className="text-xs text-on-surface-variant">© {year} EcoMarket. All rights reserved.</p>
+        <p className="text-xs text-on-surface-variant">© {year} EcoMart. All rights reserved.</p>
         <div className="flex gap-6">
           <Link href="#" className="text-xs text-on-surface-variant transition-colors hover:text-primary">
             Privacy Policy

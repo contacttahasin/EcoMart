@@ -22,10 +22,10 @@ export function CheckoutFooter() {
         <div className="space-y-3 md:col-span-2">
           <div className="flex items-center gap-2">
             <Leaf aria-hidden="true" className="h-5 w-5 text-primary" />
-            <span className="text-lg font-bold text-primary">EcoMarket</span>
+            <span className="text-lg font-bold text-primary">EcoMart</span>
           </div>
           <p className="max-w-sm text-sm text-on-surface-variant">
-            © {year} EcoMarket. Conscious commerce for a better planet. All our shipments are
+            © {year} EcoMart. Conscious commerce for a better planet. All our shipments are
             carbon-neutral and plastic-free.
           </p>
         </div>

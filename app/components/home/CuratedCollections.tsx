@@ -125,7 +125,7 @@ export default function CuratedCollections() {
               <CollectionCard
                 href="/collections/ethical-fashion"
                 imageSrc="/home/component2-im3.jpg"
-                imageAlt="Folded organic cotton shirt beside an EcoMarket tote bag"
+                imageAlt="Folded organic cotton shirt beside an EcoMart tote bag"
                 title="Ethical Fashion"
                 sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
                 heightClassName="h-[200px] sm:h-[240px] lg:h-[296px]"

@@ -94,7 +94,7 @@ export function SignupForm({ onSwitchToLogin }: SignupFormProps) {
         <p className="mt-1 text-on-surface-variant">
           {stage === "otp"
             ? "You're almost there — enter the code to activate your account."
-            : "Join EcoMarket and start shopping sustainably."}
+            : "Join EcoMart and start shopping sustainably."}
         </p>
       </div>
 

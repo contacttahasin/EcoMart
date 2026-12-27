@@ -40,7 +40,7 @@ function buildInvoiceHtml(order: RealOrder): string {
 <html><head><meta charset="utf-8"><title>Invoice ${order.orderNumber}</title>
 <style>body{font-family:sans-serif;padding:2rem;color:#222}table{width:100%;border-collapse:collapse;margin-top:1.5rem}th,td{padding:8px;border-bottom:1px solid #ddd}th{text-align:left}h1{color:#0f7a4f}</style>
 </head><body>
-<h1>EcoMarket</h1>
+<h1>EcoMart</h1>
 <h2>Invoice</h2>
 <p><strong>Order #${order.orderNumber}</strong><br/>Placed on ${formatOrderDate(order.placedAt)}</p>
 <table>

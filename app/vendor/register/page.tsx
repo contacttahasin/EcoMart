@@ -99,7 +99,7 @@ export default function VendorRegisterPage() {
 
       <footer className="w-full border-t border-outline-variant bg-surface-container-low px-4 py-8 sm:px-6">
         <div className="mx-auto flex w-full max-w-7xl flex-col items-center justify-between gap-4 md:flex-row">
-          <span className="text-lg font-bold text-primary">EcoMarket</span>
+          <span className="text-lg font-bold text-primary">EcoMart</span>
           <div className="flex flex-wrap justify-center gap-6">
             <a href="#" className="text-sm text-on-surface-variant transition-colors hover:text-primary">
               Privacy Policy
@@ -115,7 +115,7 @@ export default function VendorRegisterPage() {
             </a>
           </div>
           <p className="text-sm text-on-surface-variant">
-            © {year} EcoMarket Merchant Portal. All rights reserved.
+            © {year} EcoMart Merchant Portal. All rights reserved.
           </p>
         </div>
       </footer>

@@ -52,7 +52,7 @@ export default function Navbar() {
             href="/"
             className="text-xl font-bold leading-none tracking-[-0.01em] text-primary sm:text-2xl sm:leading-tight md:text-[32px] md:leading-10"
           >
-            EcoMarket
+            EcoMart
           </Link>
 
           <nav aria-label="Main" className="hidden items-center gap-6 text-base md:flex">

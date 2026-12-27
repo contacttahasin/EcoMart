@@ -79,7 +79,7 @@ export default function VendorLoginPage() {
   return (
     <div className="flex min-h-screen flex-col bg-background">
       <header className="sticky top-0 z-50 flex w-full items-center justify-between bg-surface px-4 py-3 shadow-[0px_12px_32px_rgba(0,0,0,0.12)] sm:px-6">
-        <span className="text-xl font-bold text-primary sm:text-2xl">EcoMarket</span>
+        <span className="text-xl font-bold text-primary sm:text-2xl">EcoMart</span>
         <Link
           href="/"
           className="flex items-center gap-1.5 text-sm font-medium text-on-surface-variant transition-colors hover:text-primary"
@@ -277,9 +277,9 @@ export default function VendorLoginPage() {
 
       <footer className="flex w-full flex-col items-center gap-4 border-t border-outline-variant bg-surface px-4 py-6 sm:flex-row sm:justify-between sm:px-6">
         <div className="flex flex-col items-center gap-1 sm:items-start">
-          <span className="text-lg font-bold text-foreground">EcoMarket</span>
+          <span className="text-lg font-bold text-foreground">EcoMart</span>
           <span className="text-xs text-on-surface-variant">
-            © {year} EcoMarket Vendor Portal. All rights reserved.
+            © {year} EcoMart Vendor Portal. All rights reserved.
           </span>
         </div>
         <div className="flex flex-wrap justify-center gap-6">
